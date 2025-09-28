@@ -1,0 +1,13 @@
+
+docx/
+*.docx
+pdf/
+*.pdf
+~$*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
